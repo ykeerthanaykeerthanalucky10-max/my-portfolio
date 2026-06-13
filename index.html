@@ -1,197 +1,221 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Portfolio</title>
-<link rel="stylesheet" href="style.css">
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            ;;
-            margin:0;
-            padding:0;
-        }
-        .header{
-            ;;
-            color:purple;
-            text-align:center;
-            padding:30px;
-        }
+<title>My Portfolio</title>
 
-        .profile-img{
-            width:200px;
-            height:200px;
-            border-radius:15px;
-            border:4px solid skyblue;
-        }
+<style>
+body{
+background-imaage:url("image.png");
+background-size:cover;
+background-repeat:no-repeat;
+backkground-position:center;
+background-attachment: fixed;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background-image:url("image.png");;
+}
 
-        .container{
-            width:80%;
-            margin:auto;
-            padding:20px;
-        }
+.header{
+    color:purple;
+    text-align:center;
+    padding:30px;
+}
 
-        .card{
-            margin-bottom:20px;
-            padding:20px;
-            border-radius:10px;
-            box-shadow:0 2px 10px;
-            background-color:gray;
-        }
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
 
-        h2{
-            color:white;
-        }
+h2{
+    color:white;
+}
 
-        ul{
-            padding-left:20px;
-        }
+.profile-img{
+    width:200px;
+    height:250px;
+    border-radius:15px;
+    border:4px solid skyblue;
+    display:block;
+    margin:auto;
+    transition:transform 1s ease;
+}
 
-        .footer{
-            text-align:center;
-            padding:15px;
-        }
+.profile-img:hover{
+    transform:rotate(360deg);
+}
 
-        a{
-            text-decoration:none;
-        }
-        a:hover{
-            text-decoration:underline;
-        }
-        img{
-            display:block;
-            margin:20px auto;
-            border-square:50px;
-            transition:transform 1s;
-            height:250px;
-            width:200px;
-            max-width:100%;
-            transition: transform 1s ease;
-        }
+.card{
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:10px;
+    background-color:gray;
+}
 
-        img:hover{
-            transform:rotate(360deg);
-        }
+ul{
+    padding-left:20px;
+    color:white;
+}
 
-        u1{
-            list-style-type:square;
-        }
+li{
+    padding:5px;
+}
 
-        li{
-            padding:5px 0;
-        }
+p{
+    color:white;
+}
 
-        footer{
-            text-align:center;
-            padding-top:20px;
-            margin-top:20px;
-        }
-        @keyframes fedeIn{
-            from{
-                opocity:0;
-                transform:translateY(30px);
-        }
-    }background: #6A0DAD
-    @media screen and (max-width:480px){
-        body{
-             background: color #ff69b4; 
-        }
-        {
-            margin:10px;
-        }
-        h1{
-            font-size:24px;
-        }
-        h2{
-            font-size:20px;
-        } 
-        img{
-            width:150%;
-            height:150px;
-        } 
-        table{
-            font-size:14px;  
-        }
-        p,li{
-            font-size:14px;
-        }
-        img{
-            width:100px;
-            max-width 180px;
-            height:auto;
-        }
-        @media screen and (max-width:850px){
-            h1{
-                font-size:30px;
-            }
-            img{
-                max-width:140%;
-            }
-        }
-    }
-            
-    </style>
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+a{
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media screen and (max-width:480px){
+
+h1{
+font-size:24px;
+}
+
+h2{
+font-size:20px;
+}
+
+.profile-img{
+width:120px;
+height:auto;
+}
+
+p,li{
+font-size:14px;
+}
+
+}
+
+</style>
+
 </head>
+
 <body>
 
-        <h2>Keerthana Y</h2>
-        <p style="color: white;">BCA Student | Web Developer | Programmer</p>
+<div class="container">
 
-        <h2>My image</h2>
-        <img src="d:\img...3.jpeg" alt="My image" height="250" width="100">
-            <h2 style="color: white;">Contact Information</h2>
-            <p style="color: white;"><b>Email:</b>
-            ykeerthanaykeerthanalucky10@gmail.com</p>
+<h2>Keerthana Y</h2>
 
-            <p>
-                <b>LinkedIn:</b>
-                <a href="https://www.linkedin.com"
-                target="_blank">Visit My Profile</a>
-            </p>
+<p>BCA Student | Web Developer | Programmer</p>
 
-            <h2>About Me</h2>
+<h2>My Image</h2>
 
-            <p style="color: white;">
-                Hello! I am Keerthana Y, a Bachelor of Computer Applications
-                (BCA) student passionate about Web Development,
-                Programming and Technology.
-            </p>
+<!-- Put image inside same folder -->
+<img src="img...3.jpeg" alt="My Image" class="profile-img">
 
-            <h2>Education</h2>
+<h2>Contact Information</h2>
 
-            <ul  style="color: white;">
-                <li>Bachelor of Computer Applications (BCA)</li>
-                <li>Government Higher Secondary School, Mittur</li>
-            </ul>
+<p>
+<b>Email:</b>
+ykeerthanaykeerthanalucky10@gmail.com
+</p>
 
-            <h2>Skills</h2>
+<p>
+<b>LinkedIn:</b>
 
-            <ul style="color: white;">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Java</li>
-            </ul>
+<a href="https://www.linkedin.com" target="_blank">
+Visit My Profile
+</a>
 
-            <h2>Projects</h2>
+</p>
 
-            <ul style="color: white;">
-                <li>Personal Portfolio Website</li>
-                <li>Student Registration Form</li>
-                <li>Calculator Using Java</li>
-            </ul>
-            <h2>Get me Touch</h2>   
-<label for="name" style="color:white;"><b>Name:</b></label><br>
-<input type="text" id="name" name="name" required><br><br>
+<h2>About Me</h2>
 
-<label for="email" style="color:white;"><b>Email ID:</b></label><br>
-<input type="email" id="email" name="email" required><br><br>
+<p>
+Hello! I am Keerthana Y, a Bachelor of Computer Applications
+(BCA) student passionate about Web Development,
+Programming and Technology.
+</p>
 
-<label for="phone" style="color:white;"><b>Phone Number:</b></label><br>
-<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
-<small style="color:white;">Enter a 10-digit phone number</small><br><br>
+<h2>Education</h2>
+
+<ul>
+<li>Bachelor of Computer Applications (BCA)</li>
+<li>Government Higher Secondary School, Mittur</li>
+</ul>
+
+<h2>Skills</h2>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Java</li>
+</ul>
+
+<h2>Projects</h2>
+
+<ul>
+<li>Personal Portfolio Website</li>
+<li>Student Registration Form</li>
+<li>Calculator Using Java</li>
+</ul>
+
+<h2>Get In Touch</h2>
+
+<form>
+
+<label style="color:white">
+<b>Name:</b>
+</label><br>
+
+<input type="text" required><br><br>
+
+<label style="color:white">
+<b>Email:</b>
+</label><br>
+
+<input type="email" required><br><br>
+
+<label style="color:white">
+<b>Phone Number:</b>
+</label><br>
+
+<input type="tel" pattern="[0-9]{10}" required>
+
+<br>
+
+<small style="color:white">
+Enter a 10-digit phone number
+</small>
+
+<br><br>
 
 <input type="submit" value="Submit">
+
 <input type="reset" value="Clear">
+
 </form>
+
+</div>
+
 </body>
 </html>
